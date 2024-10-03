@@ -1,0 +1,1 @@
+Source [https://www.solo.io/topics/api-gateway/api-gateway-vs-load-balancer/](https://www.solo.io/topics/api-gateway/api-gateway-vs-load-balancer/)
