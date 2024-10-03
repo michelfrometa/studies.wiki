@@ -14,7 +14,8 @@ Decidir quais itens remover quando a capacidade de alocação de cache atinge se
 
 
 Opciones
- Memcache
-Redis
+* Memcache
+* Redis
+* ElastiCache(GEstionado por AWS compatible con Memcache y Redis)
 
 Source [System Design - Cache](https://fidelissauro.dev/caching/)
