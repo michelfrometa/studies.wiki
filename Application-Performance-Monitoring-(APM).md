@@ -21,6 +21,9 @@ and also
 * User experience monitoring
 * Infrastructure monitoring
 
+# OpenTelemetry
+1. 
+
 Sources: 
 1. https://alerty.ai/blog/apm-tools-comparison
 1. https://betterstack.com/community/comparisons/application-performance-monitoring-tools/
