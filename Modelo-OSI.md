@@ -1,0 +1,1 @@
+Source [https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/](https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/)
