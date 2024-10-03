@@ -22,7 +22,7 @@ and also
 * Infrastructure monitoring
 
 # OpenTelemetry
-1. 
+# New Relic
 
 Sources: 
 1. https://alerty.ai/blog/apm-tools-comparison
