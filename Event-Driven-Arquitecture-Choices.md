@@ -1,3 +1,9 @@
+# **TLDR;**
+1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option
+1. If you are more concerned with being able to maintain and implement a complex set of routing rules, RabbitMQ is likely your best choice
+1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure
+
+
 ## Diferencia entre evento y mensaje
 La principal diferencia conceptual que impregna mensajes y eventos, como hemos visto, es el propósito imperativo y el propósito reactivo. Mientras que la mensajería se centra en enviar mensajes a actores específicos con un enfoque imperativo y directo de “hacer algo”, los eventos funcionan de manera reactiva y desacoplada, donde tenemos el enfoque de “algo sucedió” y los miembros reactivos toman las decisiones apropiadas basadas en este.
 
@@ -63,12 +69,9 @@ SQS, by comparison, is focused on the successful delivery and processing of mess
 ### Kinesis
 
 
-# **Choosing The Right Message Broker**
 
 ![image](https://github.com/user-attachments/assets/849293ab-852b-4fa4-b404-7169826b1198)
-1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option
-1. If you are more concerned with being able to maintain and implement a complex set of routing rules, RabbitMQ is likely your best choice
-1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure
+
 
 
 
