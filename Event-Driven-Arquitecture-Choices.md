@@ -1,7 +1,7 @@
 # **TLDR;**
 1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option(PERO ES CARO)
 1. If you are more concerned with being able to maintain and implement a complex set of routing rules, RabbitMQ is likely your best choice
-1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure
+1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure(SQS pra propagar datos pequenos Payload pequenos referencias etc)
 
 
 ## Diferencia entre evento y mensaje
@@ -68,10 +68,20 @@ SQS, by comparison, is focused on the successful delivery and processing of mess
 
 ### Kinesis
 
+### Active MQ
+
 
 
 ![image](https://github.com/user-attachments/assets/849293ab-852b-4fa4-b404-7169826b1198)
 
 
+### Tipos de evento en EDA
+1. Event Notification(X_CHANGED_TO_Y)
+ Notifica de forma simple que algo ocurrió
+2. Event-Carried State Transfer. 
+ Descreve um evento podendo carregar consigo um Payload (com informações relevantes ao acontecimento)
+3. Delta
+ Envía solo lo que alteró. 
+Leer [CQRS](https://www.google.com/search?q=CQRS&oq=CQRS&gs_lcrp=EgZjaHJvbWUyDggAEEUYORhDGIAEGIoFMgwIARAAGEMYgAQYigUyDAgCEAAYQxiABBiKBTIMCAMQABhDGIAEGIoFMgcIBBAAGIAEMgcIBRAAGIAEMgcIBhAAGIAEMgwIBxAAGEMYgAQYigUyBwgIEAAYgAQyDAgJEAAYQxiABBiKBdIBCDE4OTVqMGo5qAIAsAIB&sourceid=chrome&ie=UTF-8)
 
-
+Ambos os tipos podem carregar Headers, Metadados e Timestamps, etc,
