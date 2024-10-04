@@ -22,6 +22,7 @@ and also
 * Infrastructure monitoring
 
 # OpenTelemetry
+ https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/
 # New Relic
 
 Sources: 
