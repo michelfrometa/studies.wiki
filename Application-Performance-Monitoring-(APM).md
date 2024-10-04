@@ -22,7 +22,7 @@ and also
 * Infrastructure monitoring
 
 # OpenTelemetry
- https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/
+ https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/**Este evita el Vendor Lockin**
 # New Relic
 
 Sources: 
