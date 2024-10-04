@@ -21,7 +21,7 @@ and also
 * User experience monitoring
 * Infrastructure monitoring
 
-# OpenTelemetry **OJO Este evita el Vendor Lockin**
+# OpenTelemetry **!!! Este evita el Vendor Lockin**
  [https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/](https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/)
 # New Relic
 
