@@ -1,5 +1,5 @@
 # **TLDR;**
-1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option
+1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option(PERO ES CARO)
 1. If you are more concerned with being able to maintain and implement a complex set of routing rules, RabbitMQ is likely your best choice
 1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure
 
