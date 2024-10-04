@@ -51,4 +51,24 @@ Publicam eventos diretamente para um tópico específico dentro do Kafka
 Lee registros en una o mas particiones. Se organizam em grupos chamados “consumer groups”, identificados nominalmente. Cada registro entregue em uma partição é entregue a um único consumidor dentro de cada “consumer group”.  **La escala horizontal de consumidores sempre será limitada ao número de partições disponíveis.**
 
 ### Rabbit MQ
-### SQS
+RabbitMQ is a lightweight, open-source, and easy-to-deploy message broker that enables services and applications to communicate with each other. It supports multiple messaging protocols like AMQP (Advanced Message Queuing Protocol), and MQTT (MQ Telemetry Transport). STOMP (Simple (or Streaming) Text Orientated Messaging Protocol) and a few more.
+
+### AWS SQS/SNS
+[SNS](https://aws.amazon.com/sns/) and [SQS](https://aws.amazon.com/sqs/) represent two different ways of looking at distributed messaging.
+
+SNS is highly focused on message delivery, offering a publish-subscribe model to quickly distribute a message to an array of clients (e.g., mobile devices, HTTPS endpoints, other AWS services).
+
+SQS, by comparison, is focused on the successful delivery and processing of messages by individual clients.
+
+### Kinesis
+
+
+# **Choosing The Right Message Broker**
+
+![image](https://github.com/user-attachments/assets/849293ab-852b-4fa4-b404-7169826b1198)
+1. If you care about message retention and being able to easily re-process data, Kafka is likely your best option
+1. If you are more concerned with being able to maintain and implement a complex set of routing rules, RabbitMQ is likely your best choice
+1. If you’re a small startup looking to get up and running quickly, with minimal overhead, AWS SQS/SNS is a great option given its quick setup and cost structure
+
+
+
