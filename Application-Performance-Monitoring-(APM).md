@@ -25,6 +25,8 @@ and also
  [https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/](https://www.aspecto.io/blog/how-to-achieve-end-to-end-microservices-visibility-in-asyn-messaging-with-opentelemetry/)
 # New Relic
 
+# Cloud Logging de Google
+
 Sources: 
 1. https://alerty.ai/blog/apm-tools-comparison
 1. https://betterstack.com/community/comparisons/application-performance-monitoring-tools/
