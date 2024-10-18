@@ -1,5 +1,9 @@
 Following the principles of **loose coupling** and **attempt to minimize moving parts** can help you design applications with **MODULARITY**, **SCALABILITY** and **TESTABILITY**. 
 
+Hexagonal, Clean, Onion, and Traditional Layered Architectures are examples of architectural styles that apply to the internal structure of a software application. They are based on the principle of separation of concerns, which means dividing the application into distinct layers or modules that have different responsibilities and dependencies.
+
+**The main difference between these architectures is how they define the boundaries and interactions between the layers or modules.**
+
 # Clean Arquitecture
 
 Clean Architecture is a software architectural approach that seeks to separate system responsibilities into distinct, independent layers. These layers are organized in concentric circles, with the inner layers containing the business rules and the outer layers dealing with the user interfaces and infrastructure.
@@ -61,9 +65,13 @@ This layer is where all the details go. The Web is a detail. The database is a d
 
 ### ArchUnit(Java)
 
-# Hexagonal Architecture
+# Hexagonal Architecture(Ports & Adapters)
+
+
 
 # Onion Architecture
+
+
 
 
 Sources:
@@ -75,3 +83,5 @@ Sources:
 [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2011/11/22/Clean-Architecture.html)
 
 [The Clean Arquitecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
+[Hexagonal architecture](https://alistair.cockburn.us/hexagonal-architecture/)
