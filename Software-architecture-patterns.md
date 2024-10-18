@@ -26,6 +26,9 @@ The views do not know about the business objects, they just look in that data st
 
  Nothing in an inner circle can know anything at all about something in an outer circle. In particular, the name of something declared in an outer circle must not be mentioned by the code in the an inner circle. That includes, functions, classes. variables, or any other named software entity.
 
+# Hexagonal Architecture
+
+# Onion Architecture
 
 Sources:
 
