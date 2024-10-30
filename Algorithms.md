@@ -1,7 +1,7 @@
 # Searching algorithms
 
 ## Binary Search
-Also known as half interval search, logarithmic search or bynary chop
+Also known as half interval search, logarithmic search or binary chop
 
 # Sorting algorithms:
 
@@ -29,7 +29,7 @@ Describes the **relationship between the size of the input and the number of ope
 
 * ### O(log n): Logarithmic time
 
- Reduces the problem size by a factor with each step. Example: [Bynary Search](https://github.com/michelfrometa/studies/wiki/Algorithms#binary-search), where the input size is halved at each step
+ Reduces the problem size by a factor with each step. Example: [Binary Search](https://github.com/michelfrometa/studies/wiki/Algorithms#binary-search), where the input size is halved at each step
  of input size. Example: accessing an element in an array by index.
 
 * ### O(n): Linear time
@@ -37,9 +37,20 @@ Describes the **relationship between the size of the input and the number of ope
 Takes time directly proportional to the size of the input. Example: Traversing an array or list.
 
 * ### O(n lon g): Linearithmic time
-Example: [Merge Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#merge-sort)
 
-Takes time directly proportional to the size of the input. Example: Traversing an array or list.
+Common in algorithms that involve sorting or merging. Example: [Merge Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#merge-sort)
+
+* ### O(n²): Quadratic Time
+
+Common in algorithms involving nested loops, where each element is compared with others. Example: [Bubble Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#bubble-sort), [Selection Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#selection-sort)
+
+* ### O(2ⁿ): Exponential Time
+
+Time doubles with each additional input size. Example: Recursive algorithms for problems like the [Traveling Salesman Problem **buscar**](buscar).
+
+* ### O(n!): Factorial Time
+
+The time complexity grows factorially, usually seen in [combinatorial problems **buscar**](buscar). Example: [Generating all permutations of a list **buscar**](buscar).
 
 
 
