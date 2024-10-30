@@ -41,10 +41,10 @@ Describes the **relationship between the size of the input and the number of ope
 ** Quadratic Time**. Common in algorithms involving nested loops, where each element is compared with others. Example: [Bubble Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#bubble-sort), [Selection Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#selection-sort)
 
 * ### O(2ⁿ)
-**Exponential Time**. Time doubles with each additional input size. Example: Recursive algorithms for problems like the [Traveling Salesman Problem **buscar**](buscar).
+**Exponential Time**. Time doubles with each additional input size. Example: Recursive algorithms for the Traveling Salesman Problem.
 
 * ### O(n!)
-**Factorial Time**. The time complexity grows factorially, usually seen in [combinatorial problems **buscar**](buscar). Example: [Generating all permutations of a list **buscar**](buscar).
+**Factorial Time**. The time complexity grows factorially. Is common in combinatorial problems where all possible arrangements, combinations, or permutations must be explored. While these algorithms are conceptually simple, they **become computationally intractable as n grows**, leading to the need for optimization techniques like **dynamic programming, greedy algorithms, or approximation algorithms** to handle larger inputs more efficiently., Example: Brute force approach on TSP/N-Queens problem or Recursive approach on on permutations of a Collection.
 
 
 ## Space Complexity: Measures the **amount of memory or storage** an algorithm uses while running.
