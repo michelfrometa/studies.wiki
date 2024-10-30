@@ -1,8 +1,10 @@
 # Searching algorithms
+
 ## Binary Search
 Also known as half interval search, logarithmic search or bynary chop
 
-Sorting algorithms:
+# Sorting algorithms:
+
 ## Merge Sort
 
 Preconditions:
