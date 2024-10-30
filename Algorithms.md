@@ -1,7 +1,17 @@
 # Searching algorithms
 
 ## Binary Search
-Also known as half interval search, logarithmic search or binary chop
+
+Also known as half interval search, logarithmic search or binary chop. It tries to find a target value within a **sorted list** by repeatedly dividing the search interval in half. 
+
+Steps:
+1. Find the middle element of the list.
+2. Compare the middle element with the target.
+   * If it matches, return the position of the middle element.
+   * If the target is smaller, search in the left half.
+   * If the target is larger, search in the right half.
+3. Repeat until the target is found or the list is empty.
+
 
 # Sorting algorithms:
 
