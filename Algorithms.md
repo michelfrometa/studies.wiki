@@ -29,6 +29,17 @@ Steps:
    * If the target is larger, search in the right half.
 3. Repeat until the target is found or the list is empty.
 
+## Linear Search
+
+## Jump Search
+
+## Interpolation Search
+
+## Exponential Search
+
+## Fibonacci Search
+
+## Hashing (Direct Access)
 
 # Sorting algorithms:
 
@@ -96,12 +107,17 @@ Describes the **relationship between the size of the input and the number of ope
 
 * ### O(√n)
 
-## Space Complexity: Measures the **amount of memory or storage** an algorithm uses while running.
-### O(1) Space:
+## Space Complexity
+
+ Measures the **amount of memory or storage** an algorithm uses while running.
+
+### O(1)
 
  The algorithm uses a constant amount of space, regardless of input size. Example: An iterative algorithm with no extra data structures.
 
-### O(n) Space: The algorithm uses space proportional to the input size. Example: Storing data in a new array or recursive function calls. Merge Sort uses O(n) space because it requires additional memory to store the merged arrays.
+### O(n)
+
+ The algorithm uses space proportional to the input size. Example: Storing data in a new array or recursive function calls. Merge Sort uses O(n) space because it requires additional memory to store the merged arrays.
 
 # Why is Complexity Analysis Important?
 * Scalability: Helps predict how the algorithm will behave as input size increases, allowing you to choose algorithms that scale well.
