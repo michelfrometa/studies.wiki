@@ -33,9 +33,15 @@ Steps:
 
 ## Jump Search
 
+A stepwise search that jumps ahead by a fixed number of steps and performs linear searches within the intervals. Requires sorted data
+
 ## Interpolation Search
 
+Like binary search but calculates the probable position of the target using the value of the element. Works best when elements are uniformly distributed.
+
 ## Exponential Search
+
+First, find the range where the element is present using exponential steps, and then apply binary search within that range.
 
 ## Fibonacci Search
 
