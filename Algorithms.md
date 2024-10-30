@@ -19,7 +19,8 @@ Preconditions:
 
  is the process of determining how efficient an algorithm is. It helps us **understand how** the algorithm's **resource usage grows as the size of the input increases**. There are two main types of complexity to consider:
 
-## Time Complexity: Measures the **amount of time** an algorithm takes to complete.
+## Time Complexity:
+ Measures the **amount of time** an algorithm takes to complete.
 
 Describes the **relationship between the size of the input and the number of operations** the algorithm performs. This is often expressed using **Big O Notation**, which **classifies algorithms based on their worst-case scenario**, although best-case and average-case scenarios may also be analyzed.
 
