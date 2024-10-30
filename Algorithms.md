@@ -53,8 +53,16 @@ Time doubles with each additional input size. Example: Recursive algorithms for 
 The time complexity grows factorially, usually seen in [combinatorial problems **buscar**](buscar). Example: [Generating all permutations of a list **buscar**](buscar).
 
 
+## Space Complexity: Measures the **amount of memory or storage** an algorithm uses while running.
+### O(1) Space:
 
+ The algorithm uses a constant amount of space, regardless of input size. Example: An iterative algorithm with no extra data structures.
 
-## Space Complexity: Measures the **amount of memory** an algorithm uses while running.
+### O(n) Space: The algorithm uses space proportional to the input size. Example: Storing data in a new array or recursive function calls. Merge Sort uses O(n) space because it requires additional memory to store the merged arrays.
+
+# Why is Complexity Analysis Important?
+* Scalability: Helps predict how the algorithm will behave as input size increases, allowing you to choose algorithms that scale well.
+* Optimization: Understanding time and space complexity allows for optimizing algorithms, making them more efficient.
+* Comparisons: Provides a basis for comparing multiple algorithms and choosing the most appropriate one for a given problem.
 
 
