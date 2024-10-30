@@ -4,6 +4,21 @@
 
 Also known as half interval search, logarithmic search or binary chop. It tries to find a target value within a **sorted list** by repeatedly dividing the search interval in half. 
 
+` List<Integer> list = Arrays.sort(Arrays.asList(1, 3, 5, 7, 9, 11, 13, 15));`
+
+ `int target = 7;`
+
+ `int index = **java.util.Arrays**.binarySearch(list, target)`
+
+***
+`List<Integer> list = Collections.sort(Arrays.asList(1, 3, 5, 7, 9, 11, 13, 15));`
+
+`int target = 7;`
+
+`int index = **java.util.Collections**.binarySearch(list, target);`
+
+Also Guava and Apache.commons
+
 Steps:
 1. Find the middle element of the list.
 2. Compare the middle element with the target.
@@ -21,9 +36,6 @@ Steps:
 
 ## Selection Sort
 
-Preconditions:
-
-* **List is sorted**
 
 # Complexity analysis
 
