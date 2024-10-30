@@ -1,4 +1,6 @@
 # Searching algorithms
+![image](https://github.com/user-attachments/assets/454b2cce-8052-4265-b839-0e20b3546054)
+
 
 ## Binary Search
 
@@ -30,12 +32,36 @@ Steps:
 
 # Sorting algorithms:
 
+![image](https://github.com/user-attachments/assets/001f8786-e7e8-4123-b9e5-c673b9128aed)
+
+Stability: A **stable sorting algorithm** preserves the relative order of elements with equal values. For example, if two employees with the same age appear in a certain order before sorting, they will appear in the same order after sorting.
+
+In-Place: An in-place algorithm sorts the array without requiring additional significant space (O(1) extra space). This makes them memory-efficient.
+
+
 ## Merge Sort
 
-## Bubble Sort
+Best for scenarios where stability is important and space isn't an issue, such as when sorting large linked lists.
 
-## Selection Sort
+## Bubble Sort, Selection Sort
 
+Educational tools or useful only for very small datasets due to inefficiency.
+
+## Quick Sort
+
+ Often the fastest in practice, especially for large datasets, but not stable. Good for general-purpose sorting.
+
+## Heap Sort
+
+Provides guaranteed O(n log n) time and is in-place, but it's not stable. Useful when memory is tight.
+
+## Counting Sort, Radix Sort:
+
+Excellent for sorting integers within a known range.
+
+## TimSort:
+
+A hybrid sorting algorithm used in practice by Java (Arrays.sort()) and Python (sorted()), great for real-world data that tends to have patterns of partial order.
 
 # Complexity analysis
 
@@ -68,6 +94,7 @@ Describes the **relationship between the size of the input and the number of ope
 * ### O(n!)
 **Factorial Time**. The time complexity grows factorially. Is common in combinatorial problems where all possible arrangements, combinations, or permutations must be explored. While these algorithms are conceptually simple, they **become computationally intractable as n grows**, leading to the need for optimization techniques like **dynamic programming, greedy algorithms, or approximation algorithms** to handle larger inputs more efficiently., Example: Brute force approach on TSP/N-Queens problem or Recursive approach on on permutations of a Collection.
 
+* ### O(√n)
 
 ## Space Complexity: Measures the **amount of memory or storage** an algorithm uses while running.
 ### O(1) Space:
