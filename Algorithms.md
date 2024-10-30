@@ -7,6 +7,10 @@ Also known as half interval search, logarithmic search or bynary chop
 
 ## Merge Sort
 
+## Bubble Sort
+
+## Selection Sort
+
 Preconditions:
 
 * **List is sorted**
@@ -33,7 +37,7 @@ Describes the **relationship between the size of the input and the number of ope
 Takes time directly proportional to the size of the input. Example: Traversing an array or list.
 
 * ### O(n lon g): Linearithmic time
-Example: Merge Sort
+Example: [Merge Sort](https://github.com/michelfrometa/studies/wiki/Algorithms#merge-sort)
 
 Takes time directly proportional to the size of the input. Example: Traversing an array or list.
 
