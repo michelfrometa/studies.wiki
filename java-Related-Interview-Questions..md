@@ -283,9 +283,51 @@ For most scenarios, **implementing the Runnable interface (or using lambda expre
  * It’s easy to read and understand while providing reusability.
  * For complex cases involving multiple threads or thread management, I would prefer using ExecutorService to manage thread pools. It efficiently handles thread lifecycle, reduces the overhead of creating new threads repeatedly, and allows for better scalability in concurrent applications.
 
-## 
+## How does finaly block differs from finalize() method?
 
+* finally
 
+```
+try {
+    // Code that may throw an exception
+} catch (Exception e) {
+    // Handle exception
+} finally {
+    // Cleanup code, e.g., close a file or database connection
+}
+```
+
+* finalize() **Deprecated**. Was intended to allow objects to release resources before being moved from memory
+
+## What is Comparable and Comparator interface? List their differences
+
+* Comparable is used when you want a class to define **its** natural sorting order.
+
+```
+public class Person implements Comparable<Person> {
+    private String name;
+    private int age;
+    
+    @Override
+    public int compareTo(Person other) {
+        return this.age - other.age; // Natural ordering by age
+    }
+}
+```
+
+* Comparator is used when you need more flexibility, such as sorting by multiple criteria or when you don’t want to modify the class itself.
+
+```
+public class NameComparator implements Comparator<Person> {
+    @Override
+    public int compare(Person p1, Person p2) {
+        return p1.getName().compareTo(p2.getName()); // Comparison by name
+    }
+}
+
+```
+
+## What is Java priority Queue?
 
 
 
