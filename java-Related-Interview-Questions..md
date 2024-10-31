@@ -327,19 +327,142 @@ public class NameComparator implements Comparator<Person> {
 
 ```
 
-## What is Java priority Queue?
+## What is the structure of Java Heap?
+```
+Heap Memory:
+----------------------------------
+|      Young Generation          |
+|  |------------------------|   |
+|  |  Eden  | S0 | S1        |   |
+|  |------------------------|   |
+|                              |
+|       Old Generation          |
+----------------------------------
+       |      Metaspace        |
+----------------------------------
+```
+
+1. Young Generation
+
+**Eden Space:**
+
+ This is where new objects are initially allocated. Most objects are short-lived and quickly become eligible for garbage collection, so they often don’t stay in this space for long.
+**Survivor Spaces** (S0 and S1):
+
+ When objects survive one or more garbage collection cycles in the Eden space, they are moved to the survivor spaces (S0 and S1). These are two regions, and the objects are moved between them during minor garbage collections.
+
+Garbage Collection Strategy for Young Generation: The young generation uses a garbage collection algorithm called **Minor GC**, which is fast but occurs frequently because objects tend to have short lifetimes.
+
+2. Old Generation
+
+It holds objects that are not subject to frequent garbage collection. The garbage collection for this space is known as **Major GC** (or Full GC) and is slower compared to Minor GC but occurs less frequently.
+
+3. Metaspace
+
+Stores class metadata and other runtime information related to classes and methods. Metaspace **grows dynamically depending on the needs of the application and the underlying native memory**.
+
+4. Additional Memory Areas
+
+* Code Cache:
+
+Just-in-time (JIT) compiled code for faster execution.
+
+* Thread stacks:
+
+Not part of the Heap
 
 
+## Does Java support multiple inheritance?
+
+Only through interfaces.
+
+## What differences exist between Iterator and ListIterator?
+
+while both Iterator and ListIterator allow for iteration over elements in a collection, **ListIterator provides more functionality**, particularly **for lists**, making it a **better choice when you need to navigate in both directions and modify the list during iteration**.
+
+**ListIterator provides methods to get the current index position(nextIndex(), previousIndex())**
+
+## What is the difference between fail-fast and fail-safe?
+
+* Fail-Fast: Quickly detects and reports errors to prevent the system from running in an invalid state. It's focused on early detection and debugging. 
+Use Cases: Scenarios where immediate feedback is essential, such as in **data validation**, **resource management**, or when working with **critical systems where state integrity is paramount**.
+
+* Fail-Safe: Ensures continued operation or transitions to a safe state in the event of a failure, prioritizing system reliability and safety.
+Use Cases: Critical systems like safety-critical applications (e.g., **aviation**, **medical devices**) where it's vital to maintain operation or minimize damage even in case of failure.
+
+## What is the difference between Enumeration and Iterator interfaces?
+**Enumeration is deprecated**
+
+## What is the difference between throw and throws?
+
+* **throw**: Used to actually throw an exception.
+* **throws**: Used to declare that a method might throw exceptions, allowing the caller to handle them.
+
+## Can you access non static variables in static context?
+
+In Java, you **cannot directly access non-static variables (instance variables) from a static context** (such as a static method or static block) because static members belong to the class itself rather than to any specific instance of the class.
+However, you **can access non-static variables from a static context by first creating an instance of the class**.
+
+```
+public class Example {
+    private int instanceVariable = 10;
+
+    public static void staticMethod() {
+        // Create an instance of Example
+        Example example = new Example();
+        // Now access the non-static variable
+        System.out.println(example.instanceVariable);
+    }
+
+    public static void main(String[] args) {
+        staticMethod(); // This will print 10
+    }
+}
+```
+
+## What is the importance of hashCode() and equals() methods?
+
+1. Object Comparison:
+
+ equals() is used to compare two objects for equality. **The default implementation in the Object class compares memory addresses, but overriding equals() allows for meaningful comparisons between objects**. For instance, two different instances of a class might represent the same logical entity (like two Person objects with the same name and age).
+
+2. Hashing:
+
+hashCode() method is used to determine the bucket where the object will be store
+
+## What is the difference between ArrayList and LinkedList?
+
+ * ArrayList: Internally uses a dynamic array. When the array reaches its capacity, it is resized by creating a new array and copying the 
+ elements over. Is optimal for random access and sequential adds/removals at the end.
+ * LinkedList: Uses a doubly linked list where each element (node) holds references to both the next and previous elements. Is better for frequent insertions/deletions in the middle or beginning.
+
+## If an object reference is set to null, will the Garbage Collector inmediately free the memory held by that object?
+
+No, the memory held by the object will not be immediately freed just because the object reference is set to null. The Java Garbage Collector (GC) will only reclaim memory when it runs, and the timing of that is determined by the JVM's internal algorithms. The object becomes eligible for garbage collection once there are no more live references to it, but the GC may not run immediately. When it does run, it will find and reclaim memory from objects that are no longer reachable.
+
+## What is the difference between Array and ArrayList? When will you use Array over ArrayList?
 
 
+| **Feature**        | **Array**                                         | **ArrayList**                                      |
+|--------------------|---------------------------------------------------|---------------------------------------------------|
+| **Size**           | Fixed size, cannot be resized once created        | Dynamic size, can grow or shrink automatically    |
+| **Performance**    | Faster, direct access to elements                 | Slightly slower due to resizing and other operations |
+| **Data Type**      | Can store both primitives and objects             | Can only store objects (primitives require boxing) |
+| **Memory**         | Uses less memory (no resizing overhead)           | Uses more memory due to additional metadata       |
+| **Generics**       | Does not support generics                         | Supports generics, providing type safety          |
+| **Flexibility**    | Less flexible, size must be known beforehand      | More flexible, size adjusts automatically         |
+| **Syntax**         | More straightforward, especially for primitives   | Requires more abstraction, especially with objects|
+| **Usage Scenario** | Best for fixed-size, performance-critical data    | Best for dynamic-size collections                 |
+| **Primitives**     | Supports primitive types directly                 | Requires boxing/unboxing of primitives            |
 
+ When to Use Array Over ArrayList:
 
+ * When you know the number of elements beforehand and this number won't change.
+ * If you need fast access or modification (especially with large data sets), and don't need the dynamic resizing that ArrayList provides.
+ * If you need to work with primitives, since ArrayList requires boxing and unboxing to handle primitive data types, which can add overhead.
 
+ **In summary, use Array for efficiency and simplicity when you have a fixed-size,**
 
-
-
-
-
-
+## What is a deadlock
 
 
