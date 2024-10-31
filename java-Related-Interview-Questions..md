@@ -463,6 +463,34 @@ No, the memory held by the object will not be immediately freed just because the
 
  **In summary, use Array for efficiency and simplicity when you have a fixed-size,**
 
-## What is a deadlock
+## What is a deadlock?
+
+A deadlock is a situation in computing where two or more threads (or processes) are unable to proceed because each is waiting for the other to release a resource. This typically happens in multi-threaded or multi-process environments where multiple entities need access to shared resources, and they end up in a circular dependency.
+
+To explain it more clearly:
+
+ 1. Mutual Exclusion:
+
+ At least one resource must be held in a non-shareable mode. Only one thread can use the resource at a time.
+
+2. Hold and Wait: 
+
+A thread is holding at least one resource and is waiting for additional resources that are currently held by other threads.
+
+3. No Preemption:
+
+ Resources cannot be forcibly removed from the threads holding them; they must be released voluntarily.
+
+4. Circular Wait:
+
+ A set of two or more threads forms a circular chain where each thread waits for a resource that the next thread in the chain holds.
+
+
+**When these conditions are met, a deadlock occurs**, leading to the involved threads being stuck indefinitely unless external intervention occurs (e.g., killing a thread or restarting the process).
+
+## What is the advantage of PreparedStatement over Statement?
+
+![image](https://github.com/user-attachments/assets/6ea52716-68e6-43f3-8e43-ee5d26dc4349)
+
 
 
