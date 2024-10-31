@@ -167,10 +167,123 @@ JDBC is an abstraction layer that allows users to choose between databases. JDBC
 
 Is something related with JSP and it is deprecated. Forget about it.
 
-# 
+## Whay Collection does not extend Cloneable and Serializable interfaces?
 
+Java's design leaves the decision of supporting cloning and serialization to the specific collection implementations, providing more flexibility and control to developers.
 
+![image](https://github.com/user-attachments/assets/b337c70a-11e3-4e72-b0e0-b6964c12271f)
 
+ Key Points:
+
+ * Cloneable Support: Most collections that implement Cloneable provide a shallow copy by default.
+
+ * Serializable Support: Many collections are serializable, but the objects contained within the collection must also be serializable for the entire collection to be serialized properly.
+
+ * Better Alternatives: **In modern Java, alternatives like copy constructors or factory methods are often preferred because they provide more control and are less error-prone.**
+
+##  What is a shallow copy?
+
+Fields of the object are copíed, but if a field is a reference to another object, only the reference is copied, not the object itself.
+
+## What is the tradeoff between using an unordered array versus an ordered array?
+
+ * **Unordered Arrays**: They excel in situations where insertion is frequent, and search time isn’t critical. It’s more suited for scenarios where you add elements more than you search or need to preserve any order.
+
+ * **Ordered Arrays**: They are advantageous when frequent searches are required, as the sorted nature allows faster searching via algorithms like binary search. However, the cost of maintaining order during insertion and deletion can make it less efficient when those operations are frequent.
+
+The choice depends on the specific use case, balancing between fast insertion (unordered array) versus efficient searching (ordered array).
+
+## Explain different ways of creating a thread. Which one would you prefer and why?
+
+1. Extending the Thread class
+
+```
+class MyThread extends Thread {
+    public void run() {
+        System.out.println("Thread is running...");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        MyThread thread = new MyThread();
+        thread.start();
+    }
+}
+```
+
+2.  Implementing the Runnable interface
+
+```
+class MyRunnable implements Runnable {
+    public void run() {
+        System.out.println("Thread is running...");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Thread thread = new Thread(new MyRunnable());
+        thread.start();
+    }
+}
+```
+
+3. Using a lambda expression (with Java 8 and above)
+
+```
+public class Main {
+    public static void main(String[] args) {
+        Thread thread = new Thread(() -> {
+            System.out.println("Thread is running...");
+        });
+        thread.start();
+    }
+}
+```
+
+4. Using ExecutorService (Thread Pool)
+
+```
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class Main {
+    public static void main(String[] args) {
+        ExecutorService executor = Executors.newFixedThreadPool(2);
+        executor.execute(() -> System.out.println("Thread 1 is running..."));
+        executor.execute(() -> System.out.println("Thread 2 is running..."));
+        executor.shutdown();
+    }
+}
+```
+
+5. Using the FutureTask class
+
+```
+import java.util.concurrent.Callable;
+import java.util.concurrent.FutureTask;
+
+public class Main {
+    public static void main(String[] args) throws Exception {
+        Callable<String> callable = () -> "Task result";
+        FutureTask<String> futureTask = new FutureTask<>(callable);
+        Thread thread = new Thread(futureTask);
+        thread.start();
+        System.out.println("Result: " + futureTask.get());
+    }
+}
+```
+
+**Preferred Approach**
+For most scenarios, **implementing the Runnable interface (or using lambda expressions with it) is the preferred approach** because:
+
+ * It allows for better flexibility since your class can extend another class.
+ * It separates the task logic from the thread management, promoting better design.
+ * It’s easy to read and understand while providing reusability.
+ * For complex cases involving multiple threads or thread management, I would prefer using ExecutorService to manage thread pools. It efficiently handles thread lifecycle, reduces the overhead of creating new threads repeatedly, and allows for better scalability in concurrent applications.
+
+## 
 
 
 
