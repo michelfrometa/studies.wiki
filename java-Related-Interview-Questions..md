@@ -492,5 +492,69 @@ A thread is holding at least one resource and is waiting for additional resource
 
 ![image](https://github.com/user-attachments/assets/6ea52716-68e6-43f3-8e43-ee5d26dc4349)
 
+## Explain the role of Drivewr in JDBC
 
+In JDBC (Java Database Connectivity), the Driver interface plays a crucial role as a connector between the Java application and a specific database. It acts as an intermediary that implements the actual communication with the database based on the database's protocol.
+
+## What are Scriptlets?
+DEPRECATED
+
+## What is the role of `stub`in RMI?
+OUTDATED
+
+## What is static initilizer?
+```
+public class MyClass {
+    static int staticVar;
+    
+    // Static initializer block
+    static {
+        staticVar = 10;
+        System.out.println("Static initializer executed");
+    }
+
+    public static void main(String[] args) {
+        System.out.println(staticVar); // Outputs: 10
+    }
+}
+
+```
+
+## What is the difference between public, protected, package-private and private in Java?
+
+![image](https://github.com/user-attachments/assets/3717dfd1-0752-4096-a019-0ec851b79a7a)
+
+## What is the difference between == and equals?
+
+ * Use == when you want to check if two references point to the same object.
+ * Use equals() when you want to check if two objects are logically equivalent in terms of their values.
+
+## How can I synchronize 2 Java processes?
+
+Message Queues(RabbitMQ, KAfka, etc) Event Driven Architecture
+Sockets
+Inter Process Communication(IPC) with Files
+Database Flags
+
+## What is exactly a JavaBean?
+
+In Resume a POJO that extends Serializable
+
+## Can an enum be extended?
+
+No, they are implicitly final, meaning they can not be subclassed.
+
+## What is the JIT?
+
+Just-In-Time compilation. It is a technique used in runtime environments to improve the performance of application that run on virtual machines.
+
+Compilation: Instead of compiling the entire program ahead of time (as with traditional compilers), the JIT compiler translates bytecode or intermediate code into native machine code during execution.
+
+Execution: The JIT compiler analyzes the code as it runs, optimizing frequently executed paths. This means that it can apply optimizations based on the actual usage patterns of the application, which may not be apparent at compile time.
+
+Caching: Once a section of code has been compiled into native code, it is cached. Future calls to that code can then be executed directly from the cache, improving performance.
+
+Considerations:
+Startup Time: There may be an initial delay in performance as the JIT compiler processes the bytecode, which can be an issue for short-running applications.
+Memory Usage: The JIT compilation process may require additional memory for storing compiled code.
 
