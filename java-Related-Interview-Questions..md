@@ -558,3 +558,17 @@ Considerations:
 Startup Time: There may be an initial delay in performance as the JIT compiler processes the bytecode, which can be an issue for short-running applications.
 Memory Usage: The JIT compilation process may require additional memory for storing compiled code.
 
+## Compare the sleep() and wait() methods in Java.
+
+ * Context: sleep() is a static method of the Thread class, while wait() is an instance method of the Object class.
+
+ * Locking: sleep() does not affect locks, while wait() releases the lock on the object and waits for it to be notified.
+
+ * Purpose: sleep() is used for creating delays, whereas wait() is used for synchronization between threads.
+
+ * Synchronized Context: wait() must be called within a synchronized block, while sleep() can be called from any point in the code.
+
+Conclusion
+In summary, use sleep() when you want to pause execution for a certain period without caring about thread communication or synchronization, and use wait() when you need to coordinate actions between threads through notifying and waiting.
+
+## 
