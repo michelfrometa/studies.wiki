@@ -571,4 +571,87 @@ Memory Usage: The JIT compilation process may require additional memory for stor
 Conclusion
 In summary, use sleep() when you want to pause execution for a certain period without caring about thread communication or synchronization, and use wait() when you need to coordinate actions between threads through notifying and waiting.
 
+## Why is Java not a pure object oriented language?
+
+Java is not considered a pure object-oriented language because it supports primitive data types (e.g., int, char, double, etc.) in addition to objects. In a purely object-oriented language, everything should be represented as an object, and there shouldn't be any distinction between primitive types and object types.
+
+## List the features of the Java Programming language?
+
+* Object-Oriented
+* Platform-Independent
+* Simple and Familiar
+* Secure:
+
+Runtime environment, security APIs, bytecode verification, and the absence of explicit pointer usage
+
+* Robust:
+ 
+Strong memory management
+
+* Multithreaded
+* Portable
+* High Performance
+* Distributed:
+
+Java supports distributed computing through its networking capabilities.
+
+* Dynamic:
+
+ can dynamically load classes at runtime, making it adaptable
+
+## What do you get in the Java download file?
+
+JDK,JRE documentation, demo and example codes and source codes.
+
+## What is a ClassLoader?
+
+A ClassLoader in Java is a part of the Java Runtime Environment (JRE) that dynamically loads Java classes into the Java Virtual Machine (JVM) during runtime. It is responsible for loading the bytecode of classes from various sources like the filesystem, network, or other locations, and transforming this bytecode into objects that the JVM can execute.
+
+## What are the Memory Allocations available in Java?
+
+Java memory allocation involves a combination of the heap for object storage, the stack for thread execution, Metaspace for class metadata, and native memory for OS interactions. Each plays a crucial role in the performance and management of Java applications.
+
+1. Heap Memory:
+
+ Where objects and class instances are dynamically allocated during runtime.
+
+2. Stack Memory: 
+ Thread execution, where method invocations, local variables, and references to objects in the heap are stored.
+
+3. Metaspace:
+
+Stores class metadata
+
+4. Native Memory: 
+This memory is used by the JVM itself, as well as for external libraries and system calls, for operations requiring interaction with the OS, such as file handling, networking, or memory mapped files.
+
+5. PC Registers:
+
+6: Native methos Stacks
+
+## What are the Key differences between HEAP and STACK:
+
+Heap:
+
+ * Stores objects and class instances.
+ * Shared among all threads.
+ * Garbage collected.
+
+Stack:
+
+ * Stores method calls, local variables, and references to objects.
+ * Each thread has its own stack.
+ * Automatically cleaned up when a method exits.
+
+#  What are the differences between C++ and Java?
+
+C++: 
+
+ Write once, **COMPILE** everywhere
+
+Java: 
+
+Write once, **RUN** everywhere
+
 ## 
+
